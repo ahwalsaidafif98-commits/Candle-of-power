@@ -139,7 +139,7 @@ public class PanelEnchant {
             int pilihan = level;
             int biaya = AnvilEnchant.biaya(level);
             Component teks = Enchantment.getFullname(enchant, level).copy()
-                    .append(kreatif ? "" : " (" + biaya + " XP)");
+                    .append(kreatif || biaya == 0 ? "" : " (" + biaya + " XP)");
             boolean cukup = kreatif || client.player.experienceLevel >= biaya;
             tombol(teks, x, y + baris * TINGGI_BARIS, LEBAR, cukup, () -> ClientPlayNetworking.send(
                     new PilihEnchant(enchant.key().identifier(), pilihan)));

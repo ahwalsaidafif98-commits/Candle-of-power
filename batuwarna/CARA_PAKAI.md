@@ -29,9 +29,9 @@ Catatan:
 2. Di sebelah kiri muncul daftar enchantment yang cocok. Klik namanya.
 3. Klik level yang diinginkan. Enchantment langsung terpasang pada item itu.
 
-Biaya: 2 level XP x level enchantment (Sharpness V = 10 level). Creative gratis.
+Gratis, baik di Survival maupun Creative.
 Enchantment yang bertentangan (misalnya Sharpness dan Smite) tidak ditampilkan.
-Ubah biaya di `AnvilEnchant.java` (`XP_PER_LEVEL`, isi 0 untuk gratis).
+Kalau mau memakai biaya XP, ubah `XP_PER_LEVEL` di `AnvilEnchant.java` (contoh: 2).
 
 ## Cara membuat file .jar (tanpa install apa-apa, lewat GitHub)
 1. Ekstrak ZIP ini.

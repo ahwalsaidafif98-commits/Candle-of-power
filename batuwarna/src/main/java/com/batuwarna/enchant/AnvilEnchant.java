@@ -17,7 +17,7 @@ import net.minecraft.world.item.enchantment.EnchantmentHelper;
 /** Aturan enchant lewat anvil. Semua pemeriksaan dilakukan di server. */
 public final class AnvilEnchant {
     /** Biaya XP: jumlah ini dikali level enchantment. Isi 0 kalau mau gratis. */
-    public static final int XP_PER_LEVEL = 2;
+    public static final int XP_PER_LEVEL = 0;
 
     private AnvilEnchant() {
     }
