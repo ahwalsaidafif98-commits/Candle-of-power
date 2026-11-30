@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "batuwarna",
+  "version": "${version}",
+  "name": "Batu Warna",
+  "description": "7 batu berwarna dengan kekuatan berbeda, plus daftar enchantment di anvil.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.batuwarna.BatuWarnaMod"
+    ],
+    "client": [
+      "com.batuwarna.client.BatuWarnaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "item.batuwarna.batu_merah": "Batu Merah",
+  "tooltip.batuwarna.batu_merah": "Menembakkan bola api seperti Ghast",
+  "item.batuwarna.batu_putih": "Batu Putih",
+  "tooltip.batuwarna.batu_putih": "Melesat maju 5 blok, tanpa jeda",
+  "item.batuwarna.batu_biru": "Batu Biru",
+  "tooltip.batuwarna.batu_biru": "Membekukan mob di sekitarmu",
+  "item.batuwarna.batu_hijau": "Batu Hijau",
+  "tooltip.batuwarna.batu_hijau": "Menyembuhkan 4 hati",
+  "item.batuwarna.batu_kuning": "Batu Kuning",
+  "tooltip.batuwarna.batu_kuning": "Memanggil petir ke arah bidikan",
+  "item.batuwarna.batu_ungu": "Batu Ungu",
+  "tooltip.batuwarna.batu_ungu": "Teleport ke blok yang dibidik",
+  "item.batuwarna.batu_hitam": "Batu Hitam",
+  "tooltip.batuwarna.batu_hitam": "Menarik semua mob ke arahmu",
+  "gui.batuwarna.taruh_item": "Taruh item di slot kiri",
+  "gui.batuwarna.tidak_ada": "Tidak ada pilihan",
+  "gui.batuwarna.kembali": "< Kembali",
+  "gui.batuwarna.xp_kurang": "XP kurang: butuh %s level"
+}

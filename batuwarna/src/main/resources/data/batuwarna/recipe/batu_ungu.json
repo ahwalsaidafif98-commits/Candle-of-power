@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "MSM",
+    " D "
+  ],
+  "key": {
+    "D": "minecraft:purple_dye",
+    "M": "minecraft:ender_pearl",
+    "S": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "batuwarna:batu_ungu",
+    "count": 1
+  }
+}

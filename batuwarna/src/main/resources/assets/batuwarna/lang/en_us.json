@@ -1,0 +1,20 @@
+{
+  "item.batuwarna.batu_merah": "Red Stone",
+  "tooltip.batuwarna.batu_merah": "Shoots a ghast fireball",
+  "item.batuwarna.batu_putih": "White Stone",
+  "tooltip.batuwarna.batu_putih": "Dash 5 blocks forward, no cooldown",
+  "item.batuwarna.batu_biru": "Blue Stone",
+  "tooltip.batuwarna.batu_biru": "Freezes nearby mobs",
+  "item.batuwarna.batu_hijau": "Green Stone",
+  "tooltip.batuwarna.batu_hijau": "Heals 4 hearts",
+  "item.batuwarna.batu_kuning": "Yellow Stone",
+  "tooltip.batuwarna.batu_kuning": "Calls lightning where you aim",
+  "item.batuwarna.batu_ungu": "Purple Stone",
+  "tooltip.batuwarna.batu_ungu": "Teleport to the block you aim at",
+  "item.batuwarna.batu_hitam": "Black Stone",
+  "tooltip.batuwarna.batu_hitam": "Pulls all mobs toward you",
+  "gui.batuwarna.taruh_item": "Put item in left slot",
+  "gui.batuwarna.tidak_ada": "No options",
+  "gui.batuwarna.kembali": "< Back",
+  "gui.batuwarna.xp_kurang": "Not enough XP: need %s levels"
+}

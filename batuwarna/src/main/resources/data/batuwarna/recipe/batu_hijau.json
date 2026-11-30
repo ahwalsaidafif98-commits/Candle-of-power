@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "MSM",
+    " D "
+  ],
+  "key": {
+    "D": "#minecraft:leaves",
+    "M": "minecraft:apple",
+    "S": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "batuwarna:batu_hijau",
+    "count": 1
+  }
+}
