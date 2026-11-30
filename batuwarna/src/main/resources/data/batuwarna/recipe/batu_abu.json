@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "BSB",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:gray_dye",
+    "B": "minecraft:glass",
+    "S": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "batuwarna:batu_abu",
+    "count": 1
+  }
+}

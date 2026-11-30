@@ -70,12 +70,13 @@ public final class Kekuatan {
         return true;
     }
 
-    /** BIRU: membekukan semua mob dalam radius 7 blok. */
+    /** BIRU: membekukan semua mob dalam radius 7 blok selama 5 detik. */
     public static boolean bekukan(ServerLevel level, ServerPlayer player) {
         for (Mob mob : mobSekitar(level, player, 7.0)) {
-            mob.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 100, 5));
-            mob.setTicksFrozen(300);
             mob.hurtServer(level, level.damageSources().freeze(), 4.0F);
+            if (mob.isAlive()) {
+                Pembekuan.bekukan(level, mob);
+            }
             partikel(level, mob.position(), ParticleTypes.SNOWFLAKE, 30);
         }
         partikel(level, player.position(), ParticleTypes.SNOWFLAKE, 60);
@@ -188,6 +189,41 @@ public final class Kekuatan {
         player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 600, 0));
         partikel(level, player.position(), ParticleTypes.HAPPY_VILLAGER, 25);
         suara(level, player, SoundEvents.PLAYER_LEVELUP);
+        return true;
+    }
+
+    /** ABU-ABU: menghilang dan berlari cepat selama 20 detik. */
+    public static boolean bayangan(ServerLevel level, ServerPlayer player) {
+        player.addEffect(new MobEffectInstance(MobEffects.INVISIBILITY, 400, 0));
+        player.addEffect(new MobEffectInstance(MobEffects.SPEED, 400, 1));
+        partikel(level, player.position(), ParticleTypes.CLOUD, 30);
+        suara(level, player, SoundEvents.ENDERMAN_TELEPORT);
+        return true;
+    }
+
+    /** HIJAU MUDA: meracuni (efek wither) semua mob dalam radius 6 blok. */
+    public static boolean racun(ServerLevel level, ServerPlayer player) {
+        List<Mob> daftar = mobSekitar(level, player, 6.0);
+        if (daftar.isEmpty()) {
+            return false;
+        }
+        for (Mob mob : daftar) {
+            mob.addEffect(new MobEffectInstance(MobEffects.WITHER, 160, 1));
+            partikel(level, mob.position(), ParticleTypes.HAPPY_VILLAGER, 20);
+        }
+        suara(level, player, SoundEvents.GLASS_BREAK);
+        return true;
+    }
+
+    /** BIRU MUDA: hembusan angin yang mendorong semua mob menjauh. */
+    public static boolean angin(ServerLevel level, ServerPlayer player) {
+        for (Mob mob : mobSekitar(level, player, 8.0)) {
+            Vec3 jauh = mob.position().subtract(player.position()).multiply(1.0, 0.0, 1.0).normalize();
+            mob.setDeltaMovement(jauh.x * 1.8, 0.6, jauh.z * 1.8);
+            mob.hurtMarked = true;
+        }
+        partikel(level, player.position(), ParticleTypes.CLOUD, 60);
+        suara(level, player, SoundEvents.ENDER_DRAGON_FLAP);
         return true;
     }
 

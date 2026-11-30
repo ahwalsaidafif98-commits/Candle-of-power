@@ -3,7 +3,7 @@
   "id": "batuwarna",
   "version": "${version}",
   "name": "Batu Warna",
-  "description": "11 batu berwarna dengan kekuatan berbeda, plus daftar enchantment di anvil.",
+  "description": "14 batu berwarna dengan kekuatan berbeda, plus daftar enchantment di anvil.",
   "license": "MIT",
   "environment": "*",
   "entrypoints": {

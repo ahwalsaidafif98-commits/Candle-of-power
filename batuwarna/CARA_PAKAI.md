@@ -12,7 +12,7 @@ A = atas & bawah, B = kiri & kanan, tengah = cobblestone.
 |--------|---------------------|------------------|------------------------------------|----------|
 | Merah  | Red Dye             | Gunpowder        | Bola api seperti Ghast             | 0,5 dtk  |
 | Putih  | White Dye           | Feather          | Maju 5 blok, 10 blok saat melompat | tidak ada|
-| Biru   | Blue Dye            | Snowball         | Bekukan & lukai mob radius 7       | 8 dtk    |
+| Biru   | Blue Dye            | Snowball         | Kurung mob dalam es 5 dtk, radius 7| 8 dtk    |
 | Hijau  | Daun (jenis apa saja) | Apple          | Pulih 4 hati, hapus racun & api    | 15 dtk   |
 | Kuning | Yellow Dye          | Copper Ingot     | Petir ke arah bidikan (48 blok)    | 3 dtk    |
 | Ungu   | Purple Dye          | Ender Pearl      | Teleport ke blok bidikan (32 blok) | 2 dtk    |
@@ -21,6 +21,9 @@ A = atas & bawah, B = kiri & kanan, tengah = cobblestone.
 | Pink   | Pink Dye            | Gold Ingot       | Tahan damage + hati tambahan 10 dtk| 30 dtk   |
 | Toska  | Lapis Lazuli        | Ikan (apa saja)  | Napas air, renang cepat, 60 dtk    | 10 dtk   |
 | Cokelat| Batang kayu         | Flint            | Menambang cepat 30 dtk             | 10 dtk   |
+| Abu-abu| Gray Dye            | Glass            | Tak terlihat + cepat 20 dtk        | 30 dtk   |
+| Hijau muda | Wheat Seeds     | Spider Eye       | Racuni mob radius 6                | 10 dtk   |
+| Biru muda | Light Blue Dye   | Paper            | Dorong mob menjauh                 | 3 dtk    |
 
 Batu tidak habis dipakai. Juga ada di tab Creative "Batu Warna" dan "Tools & Utilities".
 
@@ -54,5 +57,5 @@ Hasilnya di `build/libs/`.
 
 ## Cara pasang
 1. Install Fabric Loader (0.18.1 atau lebih baru) untuk 1.21.11.
-2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-1.2.0.jar` ke folder `mods`.
+2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-1.3.0.jar` ke folder `mods`.
 3. Untuk multiplayer, pasang mod di server dan di semua pemain.

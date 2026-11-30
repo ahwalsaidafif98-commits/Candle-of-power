@@ -4,7 +4,7 @@
   "item.batuwarna.batu_putih": "White Stone",
   "tooltip.batuwarna.batu_putih": "Dash 5 blocks, 10 while jumping",
   "item.batuwarna.batu_biru": "Blue Stone",
-  "tooltip.batuwarna.batu_biru": "Freezes nearby mobs",
+  "tooltip.batuwarna.batu_biru": "Traps mobs in ice for 5 seconds",
   "item.batuwarna.batu_hijau": "Green Stone",
   "tooltip.batuwarna.batu_hijau": "Heals 4 hearts",
   "item.batuwarna.batu_kuning": "Yellow Stone",
@@ -25,5 +25,11 @@
   "tooltip.batuwarna.batu_toska": "Diving powers for 60 seconds",
   "item.batuwarna.batu_cokelat": "Brown Stone",
   "tooltip.batuwarna.batu_cokelat": "Fast mining for 30 seconds",
-  "itemGroup.batuwarna": "Color Stones"
+  "itemGroup.batuwarna": "Color Stones",
+  "item.batuwarna.batu_abu": "Gray Stone",
+  "tooltip.batuwarna.batu_abu": "Invisible and fast for 20 seconds",
+  "item.batuwarna.batu_lime": "Lime Stone",
+  "tooltip.batuwarna.batu_lime": "Poisons nearby mobs",
+  "item.batuwarna.batu_langit": "Light Blue Stone",
+  "tooltip.batuwarna.batu_langit": "Wind pushes mobs away"
 }

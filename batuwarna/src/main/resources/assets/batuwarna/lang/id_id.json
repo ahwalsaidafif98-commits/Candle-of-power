@@ -4,7 +4,7 @@
   "item.batuwarna.batu_putih": "Batu Putih",
   "tooltip.batuwarna.batu_putih": "Melesat 5 blok, 10 blok saat melompat",
   "item.batuwarna.batu_biru": "Batu Biru",
-  "tooltip.batuwarna.batu_biru": "Membekukan mob di sekitarmu",
+  "tooltip.batuwarna.batu_biru": "Mengurung mob di dalam es selama 5 detik",
   "item.batuwarna.batu_hijau": "Batu Hijau",
   "tooltip.batuwarna.batu_hijau": "Menyembuhkan 4 hati",
   "item.batuwarna.batu_kuning": "Batu Kuning",
@@ -25,5 +25,11 @@
   "tooltip.batuwarna.batu_toska": "Kekuatan menyelam selama 60 detik",
   "item.batuwarna.batu_cokelat": "Batu Cokelat",
   "tooltip.batuwarna.batu_cokelat": "Menambang cepat selama 30 detik",
-  "itemGroup.batuwarna": "Batu Warna"
+  "itemGroup.batuwarna": "Batu Warna",
+  "item.batuwarna.batu_abu": "Batu Abu-abu",
+  "tooltip.batuwarna.batu_abu": "Menghilang dan berlari cepat 20 detik",
+  "item.batuwarna.batu_lime": "Batu Hijau Muda",
+  "tooltip.batuwarna.batu_lime": "Meracuni mob di sekitar",
+  "item.batuwarna.batu_langit": "Batu Biru Muda",
+  "tooltip.batuwarna.batu_langit": "Angin mendorong mob menjauh"
 }

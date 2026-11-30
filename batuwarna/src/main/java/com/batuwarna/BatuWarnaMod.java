@@ -37,6 +37,9 @@ public class BatuWarnaMod implements ModInitializer {
         daftar("batu_pink", Kekuatan::pelindung, 600);
         daftar("batu_toska", Kekuatan::penyelam, 200);
         daftar("batu_cokelat", Kekuatan::penambang, 200);
+        daftar("batu_abu", Kekuatan::bayangan, 600);
+        daftar("batu_lime", Kekuatan::racun, 200);
+        daftar("batu_langit", Kekuatan::angin, 60);
 
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
                 .register(tab -> SEMUA_BATU.forEach(tab::accept));
@@ -51,6 +54,7 @@ public class BatuWarnaMod implements ModInitializer {
                 Identifier.fromNamespaceAndPath(MOD_ID, "batu"), tabBatu);
 
         AnvilEnchant.daftar();
+        Pembekuan.daftar();
     }
 
     private static void daftar(String nama, BatuItem.Aksi aksi, int jeda) {
