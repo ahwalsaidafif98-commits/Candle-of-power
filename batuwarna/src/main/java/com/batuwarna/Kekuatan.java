@@ -42,9 +42,9 @@ public final class Kekuatan {
         return true;
     }
 
-    /** PUTIH: melesat 5 blok mendatar. Berhenti di depan tembok, tidak memakai lapar. */
+    /** PUTIH: melesat 5 blok, atau 10 blok saat melompat. Tidak memakai lapar. */
     public static boolean melesat(ServerLevel level, ServerPlayer player) {
-        double jarak = 5.0;
+        double jarak = sedangMelompat(level, player) ? 10.0 : 5.0;
         double langkah = 0.25;
         Vec3 arah = Vec3.directionFromRotation(0.0F, player.getYRot());
         Vec3 geser = Vec3.ZERO;
@@ -152,7 +152,54 @@ public final class Kekuatan {
         return true;
     }
 
+    /** ORANYE: meluncur tinggi ke atas, turun pelan-pelan. */
+    public static boolean roket(ServerLevel level, ServerPlayer player) {
+        Vec3 gerak = player.getDeltaMovement();
+        player.setDeltaMovement(gerak.x, 1.5, gerak.z);
+        player.hurtMarked = true;
+        player.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 160, 0));
+        partikel(level, player.position(), ParticleTypes.FLAME, 30);
+        suara(level, player, SoundEvents.ENDER_DRAGON_FLAP);
+        return true;
+    }
+
+    /** PINK: pelindung selama 10 detik (tahan damage dan hati tambahan). */
+    public static boolean pelindung(ServerLevel level, ServerPlayer player) {
+        player.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 200, 1));
+        player.addEffect(new MobEffectInstance(MobEffects.ABSORPTION, 200, 1));
+        partikel(level, player.position(), ParticleTypes.HEART, 15);
+        suara(level, player, SoundEvents.PLAYER_LEVELUP);
+        return true;
+    }
+
+    /** TOSKA: bernapas di air, berenang cepat, dan melihat dalam gelap selama 60 detik. */
+    public static boolean penyelam(ServerLevel level, ServerPlayer player) {
+        player.addEffect(new MobEffectInstance(MobEffects.WATER_BREATHING, 1200, 0));
+        player.addEffect(new MobEffectInstance(MobEffects.DOLPHINS_GRACE, 1200, 0));
+        player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 1200, 0));
+        partikel(level, player.position(), ParticleTypes.HAPPY_VILLAGER, 25);
+        suara(level, player, SoundEvents.PLAYER_LEVELUP);
+        return true;
+    }
+
+    /** COKELAT: menambang lebih cepat dan melihat dalam gelap selama 30 detik. */
+    public static boolean penambang(ServerLevel level, ServerPlayer player) {
+        player.addEffect(new MobEffectInstance(MobEffects.HASTE, 600, 1));
+        player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 600, 0));
+        partikel(level, player.position(), ParticleTypes.HAPPY_VILLAGER, 25);
+        suara(level, player, SoundEvents.PLAYER_LEVELUP);
+        return true;
+    }
+
     // ---------- alat bantu ----------
+
+    private static boolean sedangMelompat(ServerLevel level, ServerPlayer player) {
+        if (player.getAbilities().flying || player.isInWater() || player.onClimbable() || player.isPassenger()) {
+            return false;
+        }
+        // cek langsung apakah ada pijakan di bawah kaki (onGround di server bisa telat setelah teleport)
+        return muat(level, player, new Vec3(0.0, -0.2, 0.0));
+    }
 
     private static boolean muat(ServerLevel level, ServerPlayer player, Vec3 geser) {
         return level.noCollision(player, player.getBoundingBox().move(geser));

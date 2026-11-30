@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "BSB",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:orange_dye",
+    "B": "minecraft:leather",
+    "S": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "batuwarna:batu_oranye",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "BSB",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:pink_dye",
+    "B": "minecraft:gold_ingot",
+    "S": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "batuwarna:batu_pink",
+    "count": 1
+  }
+}

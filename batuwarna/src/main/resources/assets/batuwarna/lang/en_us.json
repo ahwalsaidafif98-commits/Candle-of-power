@@ -2,7 +2,7 @@
   "item.batuwarna.batu_merah": "Red Stone",
   "tooltip.batuwarna.batu_merah": "Shoots a ghast fireball",
   "item.batuwarna.batu_putih": "White Stone",
-  "tooltip.batuwarna.batu_putih": "Dash 5 blocks forward, no cooldown",
+  "tooltip.batuwarna.batu_putih": "Dash 5 blocks, 10 while jumping",
   "item.batuwarna.batu_biru": "Blue Stone",
   "tooltip.batuwarna.batu_biru": "Freezes nearby mobs",
   "item.batuwarna.batu_hijau": "Green Stone",
@@ -16,5 +16,14 @@
   "gui.batuwarna.taruh_item": "Put item in left slot",
   "gui.batuwarna.tidak_ada": "No options",
   "gui.batuwarna.kembali": "< Back",
-  "gui.batuwarna.xp_kurang": "Not enough XP: need %s levels"
+  "gui.batuwarna.xp_kurang": "Not enough XP: need %s levels",
+  "item.batuwarna.batu_oranye": "Orange Stone",
+  "tooltip.batuwarna.batu_oranye": "Launch high into the air",
+  "item.batuwarna.batu_pink": "Pink Stone",
+  "tooltip.batuwarna.batu_pink": "Shield for 10 seconds",
+  "item.batuwarna.batu_toska": "Cyan Stone",
+  "tooltip.batuwarna.batu_toska": "Diving powers for 60 seconds",
+  "item.batuwarna.batu_cokelat": "Brown Stone",
+  "tooltip.batuwarna.batu_cokelat": "Fast mining for 30 seconds",
+  "itemGroup.batuwarna": "Color Stones"
 }

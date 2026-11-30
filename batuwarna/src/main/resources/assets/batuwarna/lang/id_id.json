@@ -2,7 +2,7 @@
   "item.batuwarna.batu_merah": "Batu Merah",
   "tooltip.batuwarna.batu_merah": "Menembakkan bola api seperti Ghast",
   "item.batuwarna.batu_putih": "Batu Putih",
-  "tooltip.batuwarna.batu_putih": "Melesat maju 5 blok, tanpa jeda",
+  "tooltip.batuwarna.batu_putih": "Melesat 5 blok, 10 blok saat melompat",
   "item.batuwarna.batu_biru": "Batu Biru",
   "tooltip.batuwarna.batu_biru": "Membekukan mob di sekitarmu",
   "item.batuwarna.batu_hijau": "Batu Hijau",
@@ -16,5 +16,14 @@
   "gui.batuwarna.taruh_item": "Taruh item di slot kiri",
   "gui.batuwarna.tidak_ada": "Tidak ada pilihan",
   "gui.batuwarna.kembali": "< Kembali",
-  "gui.batuwarna.xp_kurang": "XP kurang: butuh %s level"
+  "gui.batuwarna.xp_kurang": "XP kurang: butuh %s level",
+  "item.batuwarna.batu_oranye": "Batu Oranye",
+  "tooltip.batuwarna.batu_oranye": "Meluncur tinggi ke atas",
+  "item.batuwarna.batu_pink": "Batu Pink",
+  "tooltip.batuwarna.batu_pink": "Pelindung selama 10 detik",
+  "item.batuwarna.batu_toska": "Batu Toska",
+  "tooltip.batuwarna.batu_toska": "Kekuatan menyelam selama 60 detik",
+  "item.batuwarna.batu_cokelat": "Batu Cokelat",
+  "tooltip.batuwarna.batu_cokelat": "Menambang cepat selama 30 detik",
+  "itemGroup.batuwarna": "Batu Warna"
 }

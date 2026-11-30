@@ -2,14 +2,18 @@ package com.batuwarna;
 
 import com.batuwarna.enchant.AnvilEnchant;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Rarity;
 
 import java.util.ArrayList;
@@ -29,9 +33,22 @@ public class BatuWarnaMod implements ModInitializer {
         daftar("batu_kuning", Kekuatan::petir, 60);
         daftar("batu_ungu", Kekuatan::teleport, 40);
         daftar("batu_hitam", Kekuatan::tarik, 100);
+        daftar("batu_oranye", Kekuatan::roket, 40);
+        daftar("batu_pink", Kekuatan::pelindung, 600);
+        daftar("batu_toska", Kekuatan::penyelam, 200);
+        daftar("batu_cokelat", Kekuatan::penambang, 200);
 
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
                 .register(tab -> SEMUA_BATU.forEach(tab::accept));
+
+        // tab khusus di inventory Creative
+        CreativeModeTab tabBatu = FabricItemGroup.builder()
+                .title(Component.translatable("itemGroup." + MOD_ID))
+                .icon(() -> new ItemStack(SEMUA_BATU.get(0)))
+                .displayItems((parameter, isi) -> SEMUA_BATU.forEach(isi::accept))
+                .build();
+        Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
+                Identifier.fromNamespaceAndPath(MOD_ID, "batu"), tabBatu);
 
         AnvilEnchant.daftar();
     }
