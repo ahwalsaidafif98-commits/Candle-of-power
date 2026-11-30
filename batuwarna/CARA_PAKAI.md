@@ -54,5 +54,5 @@ Hasilnya di `build/libs/`.
 
 ## Cara pasang
 1. Install Fabric Loader (0.18.1 atau lebih baru) untuk 1.21.11.
-2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-1.1.0.jar` ke folder `mods`.
+2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-1.2.0.jar` ke folder `mods`.
 3. Untuk multiplayer, pasang mod di server dan di semua pemain.
