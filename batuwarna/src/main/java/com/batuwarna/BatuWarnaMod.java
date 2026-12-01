@@ -40,6 +40,7 @@ public class BatuWarnaMod implements ModInitializer {
         daftar("batu_abu", Kekuatan::bayangan, 600);
         daftar("batu_lime", Kekuatan::racun, 200);
         daftar("batu_langit", Kekuatan::angin, 60);
+        daftar("batu_krem", Kekuatan::kenyang, 600);
 
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
                 .register(tab -> SEMUA_BATU.forEach(tab::accept));

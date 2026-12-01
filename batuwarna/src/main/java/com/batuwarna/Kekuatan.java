@@ -17,6 +17,7 @@ import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.projectile.ProjectileUtil;
 import net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball;
+import net.minecraft.world.food.FoodData;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
@@ -224,6 +225,19 @@ public final class Kekuatan {
         }
         partikel(level, player.position(), ParticleTypes.CLOUD, 60);
         suara(level, player, SoundEvents.ENDER_DRAGON_FLAP);
+        return true;
+    }
+
+    /** KREM: langsung memenuhkan bar makan dan saturasi. */
+    public static boolean kenyang(ServerLevel level, ServerPlayer player) {
+        FoodData makanan = player.getFoodData();
+        if (!makanan.needsFood()) {
+            return false; // sudah penuh, batu tidak masuk jeda
+        }
+        makanan.setFoodLevel(20);
+        makanan.setSaturation(20.0F);
+        partikel(level, player.position(), ParticleTypes.HAPPY_VILLAGER, 20);
+        suara(level, player, SoundEvents.PLAYER_LEVELUP);
         return true;
     }
 

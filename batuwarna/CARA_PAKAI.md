@@ -24,6 +24,7 @@ A = atas & bawah, B = kiri & kanan, tengah = cobblestone.
 | Abu-abu| Gray Dye            | Glass            | Tak terlihat + cepat 20 dtk        | 30 dtk   |
 | Hijau muda | Wheat Seeds     | Spider Eye       | Racuni mob radius 6                | 10 dtk   |
 | Biru muda | Light Blue Dye   | Paper            | Dorong mob menjauh                 | 3 dtk    |
+| Krem   | Wheat               | Bread            | Penuhkan bar makan                 | 30 dtk   |
 
 Batu tidak habis dipakai. Juga ada di tab Creative "Batu Warna" dan "Tools & Utilities".
 
@@ -57,5 +58,5 @@ Hasilnya di `build/libs/`.
 
 ## Cara pasang
 1. Install Fabric Loader (0.18.1 atau lebih baru) untuk 1.21.11.
-2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-1.3.0.jar` ke folder `mods`.
+2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-1.4.0.jar` ke folder `mods`.
 3. Untuk multiplayer, pasang mod di server dan di semua pemain.

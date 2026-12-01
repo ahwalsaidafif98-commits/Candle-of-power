@@ -31,5 +31,7 @@
   "item.batuwarna.batu_lime": "Batu Hijau Muda",
   "tooltip.batuwarna.batu_lime": "Meracuni mob di sekitar",
   "item.batuwarna.batu_langit": "Batu Biru Muda",
-  "tooltip.batuwarna.batu_langit": "Angin mendorong mob menjauh"
+  "tooltip.batuwarna.batu_langit": "Angin mendorong mob menjauh",
+  "item.batuwarna.batu_krem": "Batu Krem",
+  "tooltip.batuwarna.batu_krem": "Memenuhkan bar makan"
 }

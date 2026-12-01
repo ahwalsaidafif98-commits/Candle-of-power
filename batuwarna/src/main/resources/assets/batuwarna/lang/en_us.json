@@ -31,5 +31,7 @@
   "item.batuwarna.batu_lime": "Lime Stone",
   "tooltip.batuwarna.batu_lime": "Poisons nearby mobs",
   "item.batuwarna.batu_langit": "Light Blue Stone",
-  "tooltip.batuwarna.batu_langit": "Wind pushes mobs away"
+  "tooltip.batuwarna.batu_langit": "Wind pushes mobs away",
+  "item.batuwarna.batu_krem": "Cream Stone",
+  "tooltip.batuwarna.batu_krem": "Refills your hunger bar"
 }
