@@ -13,6 +13,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -46,7 +47,9 @@ public class PanelEnchant {
         ItemStack sekarang = screen.getMenu().getSlot(0).getItem();
         if (!ItemStack.matches(sekarang, itemTerakhir)) {
             dipilih = null;
-            halaman = 0;
+            if (sekarang.getItem() != itemTerakhir.getItem()) {
+                halaman = 0; // item lain: mulai lagi dari nomor 1
+            }
             perluGambar = true;
         }
         if (client.player.experienceLevel != xpTerakhir) {
@@ -85,9 +88,11 @@ public class PanelEnchant {
         List<Holder.Reference<Enchantment>> cocok = client.level.registryAccess()
                 .lookupOrThrow(Registries.ENCHANTMENT)
                 .listElements()
-                .filter(e -> AnvilEnchant.boleh(itemTerakhir, e, e.value().getMaxLevel()))
-                .sorted(Comparator.comparing(
-                        (Holder.Reference<Enchantment> e) -> e.value().description().getString()))
+                .filter(e -> AnvilEnchant.cocok(itemTerakhir, e))
+                .sorted(Comparator
+                        .comparingInt((Holder.Reference<Enchantment> e) ->
+                                AnvilEnchant.urutan(e.key().identifier()))
+                        .thenComparing(e -> e.value().description().getString()))
                 .toList();
 
         if (cocok.isEmpty()) {
@@ -102,7 +107,14 @@ public class PanelEnchant {
 
         for (int i = awal; i < akhir; i++) {
             Holder.Reference<Enchantment> enchant = cocok.get(i);
-            tombol(enchant.value().description(), x, y + (i - awal) * TINGGI_BARIS, LEBAR, true, () -> {
+            // nomor tidak berubah: yang sudah maksimal diberi centang, yang bentrok diberi silang
+            int max = enchant.value().getMaxLevel();
+            boolean bisa = AnvilEnchant.boleh(itemTerakhir, enchant, max);
+            boolean selesai = EnchantmentHelper.getEnchantmentsForCrafting(itemTerakhir).getLevel(enchant) >= max;
+            Component teks = Component.literal((i + 1) + ". ")
+                    .append(enchant.value().description())
+                    .append(selesai ? " \u2714" : bisa ? "" : " \u2716");
+            tombol(teks, x, y + (i - awal) * TINGGI_BARIS, LEBAR, bisa, () -> {
                 dipilih = enchant;
                 perluGambar = true;
             });
