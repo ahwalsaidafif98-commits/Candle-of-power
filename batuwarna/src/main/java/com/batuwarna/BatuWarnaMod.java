@@ -1,6 +1,5 @@
 package com.batuwarna;
 
-import com.batuwarna.enchant.AnvilEnchant;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
@@ -54,7 +53,6 @@ public class BatuWarnaMod implements ModInitializer {
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB,
                 Identifier.fromNamespaceAndPath(MOD_ID, "batu"), tabBatu);
 
-        AnvilEnchant.daftar();
         Pembekuan.daftar();
     }
 

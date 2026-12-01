@@ -1,4 +1,4 @@
-name: Build Batu Warna
+name: Build Batu Warna dan Easy Enchant
 
 on:
   workflow_dispatch:
@@ -33,3 +33,13 @@ jobs:
         with:
           name: batuwarna-jar
           path: batuwarna/build/libs/*.jar
+
+      - name: Build Easy Enchant
+        working-directory: easyenchant
+        run: gradle build --no-daemon --stacktrace
+
+      - name: Upload Easy Enchant JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: easyenchant-jar
+          path: easyenchant/build/libs/*.jar

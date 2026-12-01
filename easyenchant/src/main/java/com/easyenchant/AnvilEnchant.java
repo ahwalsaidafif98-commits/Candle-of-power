@@ -1,4 +1,4 @@
-package com.batuwarna.enchant;
+package com.easyenchant;
 
 import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
@@ -68,7 +68,7 @@ public final class AnvilEnchant {
             int biaya = biaya(pesan.level());
             if (player.experienceLevel < biaya) {
                 player.displayClientMessage(
-                        Component.translatable("gui.batuwarna.xp_kurang", biaya), true);
+                        Component.translatable("gui.easyenchant.xp_kurang", biaya), true);
                 return;
             }
             player.giveExperienceLevels(-biaya);

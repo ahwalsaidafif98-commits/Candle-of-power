@@ -32,14 +32,7 @@ Catatan:
 - Bola api merah meledak dan bisa merusak blok (mengikuti aturan mobGriefing).
 - Batu putih berhenti di depan tembok. Tidak mengurangi lapar. Hati-hati di tepi jurang.
 
-## Daftar enchantment di anvil
-1. Buka anvil, taruh item di slot paling kiri.
-2. Di sebelah kiri muncul daftar enchantment yang cocok. Klik namanya.
-3. Klik level yang diinginkan. Enchantment langsung terpasang pada item itu.
-
-Gratis, baik di Survival maupun Creative.
-Enchantment yang bertentangan (misalnya Sharpness dan Smite) tidak ditampilkan.
-Kalau mau memakai biaya XP, ubah `XP_PER_LEVEL` di `AnvilEnchant.java` (contoh: 2).
+Enchant lewat anvil sekarang ada di mod terpisah: **Easy Enchant** (folder `easyenchant`).
 
 ## Cara membuat file .jar (tanpa install apa-apa, lewat GitHub)
 1. Ekstrak ZIP ini.
@@ -58,5 +51,5 @@ Hasilnya di `build/libs/`.
 
 ## Cara pasang
 1. Install Fabric Loader (0.18.1 atau lebih baru) untuk 1.21.11.
-2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-1.6.0.jar` ke folder `mods`.
+2. Masukkan Fabric API (versi 1.21.11) dan `batuwarna-2.0.0.jar` ke folder `mods`.
 3. Untuk multiplayer, pasang mod di server dan di semua pemain.

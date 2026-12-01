@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "easyenchant",
+  "version": "${version}",
+  "name": "Easy Enchant",
+  "description": "Pilih enchantment dan levelnya langsung di anvil, tanpa enchanted book.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.easyenchant.EasyEnchantMod"
+    ],
+    "client": [
+      "com.easyenchant.client.EasyEnchantClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/easyenchant/icon.png"
+}

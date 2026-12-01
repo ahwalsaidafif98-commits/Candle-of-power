@@ -3,15 +3,12 @@
   "id": "batuwarna",
   "version": "${version}",
   "name": "Batu Warna",
-  "description": "15 batu berwarna dengan kekuatan berbeda, plus daftar enchantment di anvil.",
+  "description": "15 batu berwarna dengan kekuatan berbeda.",
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
     "main": [
       "com.batuwarna.BatuWarnaMod"
-    ],
-    "client": [
-      "com.batuwarna.client.BatuWarnaClient"
     ]
   },
   "depends": {

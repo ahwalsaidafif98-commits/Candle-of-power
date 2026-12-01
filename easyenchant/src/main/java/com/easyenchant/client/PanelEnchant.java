@@ -1,7 +1,7 @@
-package com.batuwarna.client;
+package com.easyenchant.client;
 
-import com.batuwarna.enchant.AnvilEnchant;
-import com.batuwarna.enchant.PilihEnchant;
+import com.easyenchant.AnvilEnchant;
+import com.easyenchant.PilihEnchant;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.fabricmc.fabric.api.client.screen.v1.Screens;
 import net.minecraft.client.Minecraft;
@@ -73,7 +73,7 @@ public class PanelEnchant {
         int y = (screen.height - 166) / 2;
 
         if (itemTerakhir.isEmpty()) {
-            tombol(Component.translatable("gui.batuwarna.taruh_item"), x, y, LEBAR, false, () -> { });
+            tombol(Component.translatable("gui.easyenchant.taruh_item"), x, y, LEBAR, false, () -> { });
         } else if (dipilih == null) {
             gambarDaftar(x, y);
         } else {
@@ -91,7 +91,7 @@ public class PanelEnchant {
                 .toList();
 
         if (cocok.isEmpty()) {
-            tombol(Component.translatable("gui.batuwarna.tidak_ada"), x, y, LEBAR, false, () -> { });
+            tombol(Component.translatable("gui.easyenchant.tidak_ada"), x, y, LEBAR, false, () -> { });
             return;
         }
 
@@ -125,7 +125,7 @@ public class PanelEnchant {
 
     private void gambarLevel(int x, int y) {
         Holder.Reference<Enchantment> enchant = dipilih;
-        tombol(Component.translatable("gui.batuwarna.kembali"), x, y, LEBAR, true, () -> {
+        tombol(Component.translatable("gui.easyenchant.kembali"), x, y, LEBAR, true, () -> {
             dipilih = null;
             perluGambar = true;
         });
