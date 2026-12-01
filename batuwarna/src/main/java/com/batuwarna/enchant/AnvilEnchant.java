@@ -40,8 +40,17 @@ public final class AnvilEnchant {
         if (level < 1 || level > enchant.value().getMaxLevel() || !enchant.value().canEnchant(item)) {
             return false;
         }
-        // semua kombinasi boleh (misalnya Sharpness + Smite, atau Mending + Infinity)
-        return EnchantmentHelper.getEnchantmentsForCrafting(item).getLevel(enchant) < level;
+        var sudahAda = EnchantmentHelper.getEnchantmentsForCrafting(item);
+        if (sudahAda.getLevel(enchant) >= level) {
+            return false;
+        }
+        for (Holder<Enchantment> lain : sudahAda.keySet()) {
+            // contoh: Sharpness dan Smite tidak bisa digabung
+            if (!lain.equals(enchant) && !Enchantment.areCompatible(enchant, lain)) {
+                return false;
+            }
+        }
+        return true;
     }
 
     private static void pasang(ServerPlayer player, PilihEnchant pesan) {
